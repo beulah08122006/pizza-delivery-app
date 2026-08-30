@@ -1,6 +1,3 @@
-import { useContext } from "react";
-import { CartContext } from "../context/CartContext";
-
 type PizzaCardProps = {
   name: string;
   price: number;
